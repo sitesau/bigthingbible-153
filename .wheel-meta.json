@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1143,
+  "structure": "umbrella",
+  "slug": "bigthingbible-153",
+  "project": "big-things-australia-red-flags-137237d028486dbd9d3b38750eb95150",
+  "parent_t1_ref": "bigthingbible-017",
+  "node_role": "buffer",
+  "money_target": "bigthingbible.com.au",
+  "primary_kw": "big things australia red flags",
+  "intended_url": "https://sites-e470-2.web.app/big-things-australia-red-flags-137237d028486dbd9d3b38750eb95150/",
+  "tier": "T2",
+  "writeback_nonce": "3555d57280b8517b",
+  "links": [
+    {
+      "target_url": "https://s3.ap-southeast-2.amazonaws.com/bigthingbible-017/big-things-australia.html",
+      "anchor": "the full guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
